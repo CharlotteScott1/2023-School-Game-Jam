@@ -1,0 +1,46 @@
+00wall_top_left 16 0 16 16
+01wall_top_mid 32 0 16 16
+02wall_top_right 48 0 16 16
+
+03wall_left 16 16 16 16
+04wall_mid 32 16 16 16
+05wall_right 48 16 16 16
+
+06floor_1 16 64 16 16
+
+07wall_side_top_left 0 112 16 16
+08wall_side_top_right 16 112 16 16
+09wall_side_mid_left 0 128 16 16
+10wall_side_mid_right 16 128 16 16
+11wall_side_front_left 0 144 16 16
+12wall_side_front_right 16 144 16 16
+
+13wall_corner_top_left 32 112 16 16
+14wall_corner_top_right 48 112 16 16
+15wall_corner_left 32 128 16 16
+16wall_corner_right 48 128 16 16
+17wall_corner_bottom_left 32 144 16 16
+18wall_corner_bottom_right 48 144 16 16
+19wall_corner_front_left 32 160 16 16
+20wall_corner_front_right 48 160 16 16
+
+21wall_inner_corner_l_top_left 80 128 16 16
+22wall_inner_corner_l_top_rigth 64 128 16 16
+23wall_inner_corner_mid_left 80 144 16 16
+24wall_inner_corner_mid_rigth 64 144 16 16
+25wall_inner_corner_t_top_left 80 160 16 16
+26wall_inner_corner_t_top_rigth 64 160 16 16
+
+27doors_all 16 221 64 35
+28doors_frame_left 16 224 16 32
+29doors_frame_top 32 221 32 3
+30doors_frame_righ 63 224 16 32
+31doors_leaf_closed 32 224 32 32
+32doors_leaf_open 80 224 32 32
+
+33necromancer_idle_anim 368 268 16 20 4
+34necromancer_run_anim 368 268 16 20 4
+
+35knight_m_idle_anim 128 100 16 28 4
+36knight_m_run_anim 192 100 16 28 4
+37knight_m_hit_anim 256 100 16 28 1
